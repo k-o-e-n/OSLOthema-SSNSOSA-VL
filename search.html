@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zoeken · SSN/SOSA in Vlaanderen</title>
+    <meta name="description" content="Referentiewerk over het modelleren van waarnemingen, herkomst, plannen, grootheden, plaats en tijd met SOSA, PROV-O, P-PLAN, QUDT, GeoSPARQL en OWL-Time." />
+    <link rel="icon" href="./assets/vlaanderen.png" />
+    <link rel="stylesheet" href="./assets/flux.css" />
+    <script type="module" src="./assets/flux/flux.js"></script>
+</head>
+<body>
+<!-- Structures/dashboard: de links hebben geen iconen, dus not-collapsible. -->
+<vl-dashboard user-name="SSN/SOSA in Vlaanderen" user-icon="vlaanderen" not-collapsible>
+    <vl-nav-link slot="nav-main" href="./.">Start</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./inleiding/">I. Waarom</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./samenhang/">II. Samenhang</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./modelleren/">III. Modelleren</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./regels/">IV. Regels</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./patronen/">V. Patronen</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./werkwijze/">VI. Werkwijze</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./casussen/">VII. Casussen</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./oefenen/">VIII. Oefenen</vl-nav-link>
+    <vl-nav-link slot="nav-main" href="./bijlagen/woordenlijst/">Bijlagen</vl-nav-link>
+
+    <div slot="content">
+        <vl-dashboard-header page-title="Zoeken">
+            <!-- Zoeken in de index van de search-plugin van MkDocs, op search.html (assets/flux/flux.js). -->
+            <form slot="header-actions" role="search" aria-label="Zoeken in SSN/SOSA in Vlaanderen" data-zoekpagina="./search.html">
+                <div class="vl-group vl-group--input-group">
+                    <vl-input-field input-group block type="search" name="q" label="Zoekterm" autocomplete="off"></vl-input-field>
+                    <vl-button input-group icon="search" type="submit" label="Zoeken" tertiary></vl-button>
+                </div>
+            </form>
+            <vl-button slot="header-actions" cta-link="https://github.com/Informatievlaanderen/OSLOthema-SSNSOSA-VL" external tertiary>OSLOthema-SSNSOSA-VL op GitHub</vl-button>
+        </vl-dashboard-header>
+        <div class="ssn-inhoud">
+            
+<div id="zoekresultaten" data-basis="./" aria-live="polite"></div>
+
+        </div>
+    </div>
+
+</vl-dashboard>
+<footer class="ssn-footer">
+            <div class="ssn-footer__brand">
+                <img class="ssn-footer__logo" src="./assets/vlaanderen.svg" alt="Vlaanderen verbeelding werkt" width="239" height="95" />
+                <vl-typography>
+                    <p>
+                        Een referentiewerk van Informatie Vlaanderen (OSLO), Vlaamse overheid. De regels, patronen en
+                        werkwijzen komen uit de modelleergids <a href="https://github.com/milieuinfo/oslo-ld-kit">oslo-ld-kit</a>;
+                        de datavoorbeelden uit <a href="https://github.com/Informatievlaanderen/OSLOthema-SSNSOSA-VL">OSLOthema-SSNSOSA-VL</a>.
+                    </p>
+                </vl-typography>
+            </div>
+            <div class="ssn-footer__meta">
+                <span>Informatie Vlaanderen — OSLO</span>
+            </div>
+</footer>
+</body>
+</html>
